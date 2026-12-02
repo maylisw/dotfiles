@@ -21,4 +21,6 @@ if OS.mac?
 
   tap "nikitabobko/tap"
   cask "nikitabobko/tap/aerospace"
+
+  brew "herdr" if !ENV["USER"].to_s.empty?
 end
