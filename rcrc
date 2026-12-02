@@ -1,1 +1,6 @@
 EXCLUDES="Brewfile Brewfile.lock.json install.sh setup-devbox.sh"
+
+# Work laptops (st-mwhetsel1, st-mwhetsel2, ...) share one host-st-mwhetsel dir
+case "$(hostname -s)" in
+    st-mwhetsel[0-9]*) HOSTNAME="st-mwhetsel" ;;
+esac

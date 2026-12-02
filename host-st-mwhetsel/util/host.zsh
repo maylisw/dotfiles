@@ -11,5 +11,6 @@ export GH_HOST=git.corp.stripe.com
 export SRC_ACCESS_TOKEN=sgp_foobar
 export SRC_ENDPOINT="http://sourcegraph.corp.stripe.com"
 export SRC_PROXY="unix://~/.stripeproxy"
+export SC_DISABLE_PREFLIGHT=1
 
 source ~/.util/stripe.zsh
