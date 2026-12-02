@@ -13,7 +13,6 @@ brew "rcm"
 brew "ripgrep"
 brew "protobuf"
 brew "ncdu"
-brew "herdr"
 
 # macOS-only; on Linux (devboxes) these are skipped entirely
 if OS.mac?
@@ -22,4 +21,6 @@ if OS.mac?
 
   tap "nikitabobko/tap"
   cask "nikitabobko/tap/aerospace"
+
+  brew "herdr" if !ENV["USER"].to_s.empty?
 end
